@@ -13,7 +13,7 @@ from .attack_surface_engine import (
 )
 
 __version__ = "1.0.0"
-__author__ = "Bharath Kumar"
+__author__ = "Northleaf Studio"
 
 __all__ = [
     "AttackSurfaceEngine",
