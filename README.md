@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Latest-green)](https://fastapi.tiangolo.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Security](https://img.shields.io/badge/Security-Enterprise-red)](https://github.com/bharathk2498/security-tools-platform)
+[![Security](https://img.shields.io/badge/Security-Enterprise-red)](https://github.com/northleaf-studio/security-tools-platform)
 
 ## 🚀 Quick Start
 
@@ -18,7 +18,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/bharathk2498/security-tools-platform.git
+git clone https://github.com/northleaf-studio/security-tools-platform.git
 cd security-tools-platform
 
 # Install dependencies
@@ -347,15 +347,12 @@ spec:
 ## 📞 Support
 
 ### Contact Information
-- **Author**: Bharath Kumar
-- **Email**: bharathk9339@gmail.com
-- **LinkedIn**: [linkedin.com/in/bharathk2498](https://linkedin.com/in/bharathk2498)
-- **GitHub**: [github.com/bharathk2498](https://github.com/bharathk2498)
+- **GitHub**: [github.com/northleaf-studio](https://github.com/northleaf-studio)
 
 ### Issue Reporting
-- **Bug Reports**: [GitHub Issues](https://github.com/bharathk2498/security-tools-platform/issues)
-- **Feature Requests**: [GitHub Discussions](https://github.com/bharathk2498/security-tools-platform/discussions)
-- **Security Issues**: Email security issues directly
+- **Bug Reports**: [GitHub Issues](https://github.com/northleaf-studio/security-tools-platform/issues)
+- **Feature Requests**: [GitHub Discussions](https://github.com/northleaf-studio/security-tools-platform/discussions)
+- **Security Issues**: Use GitHub private vulnerability reporting
 
 ## 📄 License
 
